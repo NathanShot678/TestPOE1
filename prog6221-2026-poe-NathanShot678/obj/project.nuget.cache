@@ -1,0 +1,14 @@
+{
+  "version": 2,
+  "dgSpecHash": "rPoj6Ajd3zs=",
+  "success": true,
+  "projectFilePath": "C:\\Users\\shotl\\source\\repos\\EMGPON\\prog6221-2026-poe-NathanShot678\\POE.csproj",
+  "expectedPackageFiles": [
+    "C:\\Users\\shotl\\.nuget\\packages\\system.windows.extensions\\10.0.5\\system.windows.extensions.10.0.5.nupkg.sha512",
+    "C:\\Users\\shotl\\.nuget\\packages\\microsoft.aspnetcore.app.ref\\8.0.25\\microsoft.aspnetcore.app.ref.8.0.25.nupkg.sha512",
+    "C:\\Users\\shotl\\.nuget\\packages\\microsoft.netcore.app.host.win-x64\\8.0.25\\microsoft.netcore.app.host.win-x64.8.0.25.nupkg.sha512",
+    "C:\\Users\\shotl\\.nuget\\packages\\microsoft.netcore.app.ref\\8.0.25\\microsoft.netcore.app.ref.8.0.25.nupkg.sha512",
+    "C:\\Users\\shotl\\.nuget\\packages\\microsoft.windowsdesktop.app.ref\\8.0.25\\microsoft.windowsdesktop.app.ref.8.0.25.nupkg.sha512"
+  ],
+  "logs": []
+}
